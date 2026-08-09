@@ -1,0 +1,112 @@
+# ================================
+
+# Android / Gradle
+
+# ================================
+
+.gradle/
+**/build/
+build/
+captures/
+
+# Gradle local configuration
+
+local.properties
+
+# ================================
+
+# Android Studio / IntelliJ
+
+# ================================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ================================
+
+# Kotlin
+
+# ================================
+
+.kotlin/
+*.kotlin_module
+
+# ================================
+
+# Generated / Compiled files
+
+# ================================
+
+*.class
+*.jar
+
+# Keep Gradle Wrapper JAR
+
+!gradle/wrapper/gradle-wrapper.jar
+
+# ================================
+
+# APK / Android artifacts
+
+# ================================
+
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ================================
+
+# Build output
+
+# ================================
+
+/app/build/
+/build/
+
+# ================================
+
+# OS generated files
+
+# ================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+
+# Temporary files
+
+# ================================
+
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# ================================
+
+# VS Code (if used)
+
+# ================================
+
+.vscode/
+
+# ================================
+
+# Keystore / signing files
+
+# ================================
+
+*.jks
+*.keystore
+
+# Do NOT commit secrets
+
+secrets.properties
+google-services.json
